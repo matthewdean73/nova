@@ -1,0 +1,21 @@
+lean_baseline:
+  cloud_usage: "off"
+  workers:
+    min: 1
+    max: 2
+  models:
+    local:
+      name: "Owen-2.5-7b"
+      source: "local"
+      enabled: true
+    cloud:
+      enabled: false
+  memory_budget_mb: 256
+  max_tokens_per_response: 1024
+  watchdog:
+    enabled: true
+    max_runtime_seconds: 600
+    memory_threshold_mb: 200
+  quotas:
+    max_concurrent_agents: 2
+    logRetentionDays: 7

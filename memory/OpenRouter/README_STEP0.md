@@ -1,0 +1,1 @@
+Step-0 draft for four main docs (SOUL.md, USER.md, MEMORY.md, AGENTS.md) with Growth alignment. Includes rationale and sign-off prompts.

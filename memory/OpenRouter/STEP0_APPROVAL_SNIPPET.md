@@ -1,0 +1,1 @@
+Step-0 approval snippet for quick sign-off.
